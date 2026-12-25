@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">ThetaDesk</string>
+    <string name="cd_refresh_market">Refresh live market data</string>
+    <string name="cd_hero_banner">Options volatility curve background</string>
+    <string name="cd_remove_position">Remove monitored straddle</string>
+    <string name="cd_add_monitor">Monitor this straddle</string>
+    <string name="cd_close_sheet">Close details sheet</string>
+    <string name="cd_asset_badge">Asset badge</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_playbook">Playbook</string>
+    <string name="nav_chain">Chain</string>
+    <string name="nav_rules">Monitor</string>
+    <string name="subtitle_exchange">Delta Exchange India</string>
+    <string name="label_live">LIVE</string>
+    <string name="label_stale">CACHED</string>
+    <string name="label_connecting">SYNCING</string>
+    <string name="label_offline">OFFLINE</string>
+    <string name="empty_chain_title">No active strikes loaded</string>
+    <string name="empty_chain_subtitle">Pull live option tickers from Delta Exchange India for BTC, ETH, and Gold (XAUT).</string>
+    <string name="empty_monitor_title">No straddles monitored yet</string>
+    <string name="empty_monitor_subtitle">Tap Monitor Straddle on any live signal card or strike row to track real-time theta decay, breakevens, and exit triggers.</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_inspect_chain">Inspect Chain</string>
+    <string name="action_monitor_straddle">Monitor Straddle</string>
+    <string name="action_open_playbook">Timing Playbook</string>
+    <string name="disclaimer_footer">Read-only public market data from api.india.delta.exchange. Not investment advice; verify live order books before trading.</string>
+</resources>

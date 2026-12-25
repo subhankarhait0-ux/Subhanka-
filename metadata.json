@@ -1,0 +1,6 @@
+{
+  "name": "ThetaDesk",
+  "description": "Delta Exchange India BTC, ETH, and Gold (XAUT) options theta timing scanner with short straddle entry and exit engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
